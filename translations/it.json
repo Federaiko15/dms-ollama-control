@@ -1,0 +1,224 @@
+{
+    "Bar icon": {
+        "Bar icon": "Icona nella barra"
+    },
+    "Icon shown in the bar": {
+        "Icon shown in the bar": "Icona mostrata nella barra"
+    },
+    "Brain": {
+        "Brain": "Cervello"
+    },
+    "Robot": {
+        "Robot": "Robot"
+    },
+    "Chip": {
+        "Chip": "Chip"
+    },
+    "Spark": {
+        "Spark": "Scintilla"
+    },
+    "Text next to the icon": {
+        "Text next to the icon": "Testo accanto all'icona"
+    },
+    "The total GPU option keeps querying the graphics card, which stops it from sleeping on battery": {
+        "The total GPU option keeps querying the graphics card, which stops it from sleeping on battery": "L'opzione GPU totale interroga di continuo la scheda video e le impedisce di andare in sospensione a batteria"
+    },
+    "Nothing": {
+        "Nothing": "Niente"
+    },
+    "VRAM used by Ollama, while a model is loaded": {
+        "VRAM used by Ollama, while a model is loaded": "VRAM usata da Ollama, quando c'è un modello caricato"
+    },
+    "Total VRAM in use on the GPU, always": {
+        "Total VRAM in use on the GPU, always": "VRAM totale in uso sulla GPU, sempre"
+    },
+    "Keep loaded for": {
+        "Keep loaded for": "Tieni caricato per"
+    },
+    "How long a model loaded from this panel stays in memory when idle": {
+        "How long a model loaded from this panel stays in memory when idle": "Per quanto tempo un modello caricato da questo pannello resta in memoria se inattivo"
+    },
+    "Until unloaded": {
+        "Until unloaded": "Finché non lo scarichi"
+    },
+    "Background refresh": {
+        "Background refresh": "Aggiornamento in background"
+    },
+    "How often the bar checks Ollama while the panel is closed": {
+        "How often the bar checks Ollama while the panel is closed": "Ogni quanto la barra controlla Ollama a pannello chiuso"
+    },
+    "Ollama did not answer": {
+        "Ollama did not answer": "Ollama non ha risposto"
+    },
+    "stays loaded": {
+        "stays loaded": "resta caricato"
+    },
+    "unloads in %1": {
+        "unloads in %1": "si scarica tra %1"
+    },
+    "%1% on GPU": {
+        "%1% on GPU": "%1% su GPU"
+    },
+    "Could not load %1": {
+        "Could not load %1": "Impossibile caricare %1"
+    },
+    "Could not unload %1": {
+        "Could not unload %1": "Impossibile scaricare %1"
+    },
+    "No model in memory": {
+        "No model in memory": "Nessun modello in memoria"
+    },
+    "Models unloaded, %1 of VRAM freed": {
+        "Models unloaded, %1 of VRAM freed": "Modelli scaricati, liberati %1 di VRAM"
+    },
+    "Could not start Ollama": {
+        "Could not start Ollama": "Impossibile avviare Ollama"
+    },
+    "The server is not running": {
+        "The server is not running": "Il server non è in esecuzione"
+    },
+    "%1 in memory": {
+        "%1 in memory": "%1 in memoria"
+    },
+    "Unload every model": {
+        "Unload every model": "Scarica tutti i modelli"
+    },
+    "Refresh": {
+        "Refresh": "Aggiorna"
+    },
+    "%1 of %2": {
+        "%1 of %2": "%1 di %2"
+    },
+    "other %1": {
+        "other %1": "altro %1"
+    },
+    "free %1": {
+        "free %1": "liberi %1"
+    },
+    "Unloading…": {
+        "Unloading…": "Scaricamento…"
+    },
+    "Loading…": {
+        "Loading…": "Caricamento…"
+    },
+    "Does not fit in VRAM: %1% runs on the CPU": {
+        "Does not fit in VRAM: %1% runs on the CPU": "Non entra nella VRAM: il %1% gira sulla CPU"
+    },
+    "Unload from memory": {
+        "Unload from memory": "Scarica dalla memoria"
+    },
+    "Load into memory": {
+        "Load into memory": "Carica in memoria"
+    },
+    "No models installed": {
+        "No models installed": "Nessun modello installato"
+    },
+    "Ollama is not running": {
+        "Ollama is not running": "Ollama non è in esecuzione"
+    },
+    "Start Ollama": {
+        "Start Ollama": "Avvia Ollama"
+    },
+    "Embedding: turns text into vectors for search and RAG, it cannot chat": {
+        "Embedding: turns text into vectors for search and RAG, it cannot chat": "Embedding: trasforma il testo in vettori per ricerca e RAG, non serve per chattare"
+    },
+    "Chat: answers questions and writes text": {
+        "Chat: answers questions and writes text": "Chat: risponde alle domande e scrive testo"
+    },
+    "reads images": {
+        "reads images": "legge le immagini"
+    },
+    "can call tools, usable for agents": {
+        "can call tools, usable for agents": "sa usare strumenti, adatto agli agenti"
+    },
+    "reasons before answering": {
+        "reasons before answering": "ragiona prima di rispondere"
+    },
+    "%1K context": {
+        "%1K context": "contesto %1K"
+    },
+    "%1 on GPU": {
+        "%1 on GPU": "%1 su GPU"
+    },
+    "stopped": {
+        "stopped": "spento"
+    },
+    "Could not start %1": {
+        "Could not start %1": "Impossibile avviare %1"
+    },
+    "%1 is ready": {
+        "%1 is ready": "%1 è pronto"
+    },
+    "Could not stop Strata": {
+        "Could not stop Strata": "Impossibile fermare Strata"
+    },
+    "Strata stopped, %1 of VRAM freed": {
+        "Strata stopped, %1 of VRAM freed": "Strata fermato, %1 di VRAM liberati"
+    },
+    "Strata stopped": {
+        "Strata stopped": "Strata fermato"
+    },
+    "Local models": {
+        "Local models": "Modelli locali"
+    },
+    "Ollama off": {
+        "Ollama off": "Ollama spento"
+    },
+    "Ollama idle": {
+        "Ollama idle": "Ollama a riposo"
+    },
+    "Ollama: %1 in memory": {
+        "Ollama: %1 in memory": "Ollama: %1 in memoria"
+    },
+    "Strata serving": {
+        "Strata serving": "Strata attivo"
+    },
+    "Strata off": {
+        "Strata off": "Strata spento"
+    },
+    "Free the VRAM: unload Ollama's models and stop Strata": {
+        "Free the VRAM: unload Ollama's models and stop Strata": "Libera la VRAM: scarica i modelli di Ollama e ferma Strata"
+    },
+    "Chat, code and agents through Strata; web chat and OpenAI-style API": {
+        "Chat, code and agents through Strata; web chat and OpenAI-style API": "Chat, codice e agenti tramite Strata; chat web e API stile OpenAI"
+    },
+    "Unloading Ollama, then starting…": {
+        "Unloading Ollama, then starting…": "Scarico Ollama, poi avvio…"
+    },
+    "Starting… it can take a few minutes": {
+        "Starting… it can take a few minutes": "Avvio… può richiedere qualche minuto"
+    },
+    "Stopping…": {
+        "Stopping…": "Arresto…"
+    },
+    "Open the Strata monitor": {
+        "Open the Strata monitor": "Apri il monitor di Strata"
+    },
+    "Open the web chat": {
+        "Open the web chat": "Apri la chat web"
+    },
+    "Stop Strata and free its VRAM": {
+        "Stop Strata and free its VRAM": "Ferma Strata e libera la sua VRAM"
+    },
+    "Start with Strata": {
+        "Start with Strata": "Avvia con Strata"
+    },
+    "Open the Strata monitor on start": {
+        "Open the Strata monitor on start": "Apri il monitor di Strata all'avvio"
+    },
+    "After a Strata model starts from the panel, open its monitor in a terminal": {
+        "After a Strata model starts from the panel, open its monitor in a terminal": "Quando un modello Strata parte dal pannello, apre il suo monitor in un terminale"
+    },
+    "Unload Ollama before starting Strata": {
+        "Unload Ollama before starting Strata": "Scarica Ollama prima di avviare Strata"
+    },
+    "Both want the whole graphics card: with this on, Ollama's models leave first": {
+        "Both want the whole graphics card: with this on, Ollama's models leave first": "Entrambi vogliono tutta la scheda video: se attivo, i modelli di Ollama escono prima"
+    },
+    "Terminal": {
+        "Terminal": "Terminale"
+    },
+    "Terminal that opens the Strata monitor; it must accept -e": {
+        "Terminal that opens the Strata monitor; it must accept -e": "Terminale che apre il monitor di Strata; deve accettare -e"
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "id": "ollamaControl",
+    "name": "Ollama Control",
+    "description": "Shows which local Ollama and Strata models are in memory and how much VRAM they take; loads, unloads, starts and stops them from the bar.",
+    "version": "1.1.0",
+    "author": "federaiko",
+    "type": "widget",
+    "capabilities": ["dankbar-widget", "ai"],
+    "component": "./OllamaControl.qml",
+    "icon": "neurology",
+    "settings": "./OllamaControlSettings.qml",
+    "requires_dms": ">=2.1.0",
+    "permissions": ["settings_read", "settings_write", "process"]
+}
