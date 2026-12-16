@@ -7,6 +7,10 @@ A [DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell) bar widg
 - GPU VRAM bar (NVIDIA)
 - optional Strata presets: start, stop, open the monitor or web UI
 
+<p>
+  <img src="screenshots/loaded.png" width="400" alt="Popout with a model loaded">
+  <img src="screenshots/idle.png" width="400" alt="Popout with Ollama idle">
+</p>
 
 ## Requirements
 
